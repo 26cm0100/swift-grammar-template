@@ -1,29 +1,9 @@
 // week01: 型と制御構文の再確認、配列・辞書・範囲
-// このプログラムは、1CM1 の成績を並べ替えたり、合格した人を数えたり、名前から点数を引いたりします。
 
-// MARK: - 概念 / Java / Swift
-// 概念              Java                                Swift
-// 定数              final int n = 5;                    let n = 5
-// 変数              int n = 5;                          var n = 5
-// 型推論            var n = 5;（Java 10 以降）           let n = 5
-// 型注釈            int n = 5;                          let n: Int = 5
-// 配列              int[] a = {1, 2};                   let a = [1, 2]
-//                   List<Integer> a = List.of(1, 2);
-// 要素数            a.length ／ a.size()                a.count
-// 連想配列          Map<String, Integer> m              let m: [String: Int]
-// 添字の繰り返し     for (int i = 0; i < n; i++)         for i in 0..<n
-// 拡張for           for (int x : a)                     for x in a
-// 条件付きの繰り返し  for の中に if                        for x in a where 条件
-// 多分岐            switch (x) { case 1: ... break; }   switch x { case 1: ... }
-//                   break を書かないと次に落ちる           break は不要。網羅していないとエラー
-// 暗黙の型変換       int から double は自動               自動変換なし。Double(n) と書く
-
-// MARK: - チェック関数
+// MARK: - チェック関数・言語モードの確認
 func check(_ name: String, _ condition: Bool) {
     print(condition ? "OK  \(name)" : "NG  \(name)")
 }
-
-// MARK: - 言語モードの確認
 #if swift(>=6.0)
 let isSwift6 = true
 #else
@@ -31,7 +11,6 @@ let isSwift6 = false
 #endif
 check("Swift 6 の言語モード", isSwift6)
 
-// MARK: - 読む
 // 1.let と var、型注釈と型推論
 // 1-1
 let className = "1CM1"
@@ -42,9 +21,7 @@ print("\(className) の成績表は \(updateCount) 回目の更新です")
 let passingScore: Int = 60
 let targetAverage = 75.5
 print(type(of: passingScore), type(of: targetAverage)) // type(of:)変数の型名を出力
-// print(passingScore + targetAverage) // この行のコメントを外すと何が起きますか?
 print("目標平均との差: \(targetAverage - Double(passingScore))") // 明示的変換
-
 
 // 2.配列
 // 2-1
@@ -106,7 +83,7 @@ default: // 例外処理は必ず記述
     print("評価 D")
 }
 
-// 5. 辞書
+// 5.辞書
 let scoreOf: [String: Int] = [
     "電子太郎": 82,
     "電子花子": 55,
@@ -118,11 +95,7 @@ print("辞書の件数: \(scoreOf.count)")
 for (name, score) in scoreOf {
     print("\(name) \(score) 点")
 }
-// 上の for-in を3回実行して、並ぶ順番を見比べてください
-
-// 次の行はコメントのままにしてあります。単元2（Optional）で外します
-// print(scoreOf["電子太郎"])
-
+// 上の for-in を3回実行して、並ぶ順番を見比べる
 
 // MARK: - 演習
 // 演習1:
