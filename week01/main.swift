@@ -2,22 +2,21 @@
 // このプログラムは、1CM1 の成績を並べ替えたり、合格した人を数えたり、名前から点数を引いたりします。
 
 // MARK: - 概念 / Java / Swift
-//
-//  概念              Java                                Swift
-//  定数              final int n = 5;                    let n = 5
-//  変数              int n = 5;                          var n = 5
-//  型推論            var n = 5;（Java 10 以降）           let n = 5
-//  型注釈            int n = 5;                          let n: Int = 5
-//  配列              int[] a = {1, 2};                   let a = [1, 2]
-//                    List<Integer> a = List.of(1, 2);
-//  要素数            a.length ／ a.size()                a.count
-//  連想配列          Map<String, Integer> m              let m: [String: Int]
-//  添字の繰り返し     for (int i = 0; i < n; i++)         for i in 0..<n
-//  拡張for           for (int x : a)                     for x in a
-//  条件付きの繰り返し  for の中に if                        for x in a where 条件
-//  多分岐            switch (x) { case 1: ... break; }   switch x { case 1: ... }
-//                    break を書かないと次に落ちる           break は不要。網羅していないとエラー
-//  暗黙の型変換       int から double は自動               自動変換なし。Double(n) と書く
+// 概念              Java                                Swift
+// 定数              final int n = 5;                    let n = 5
+// 変数              int n = 5;                          var n = 5
+// 型推論            var n = 5;（Java 10 以降）           let n = 5
+// 型注釈            int n = 5;                          let n: Int = 5
+// 配列              int[] a = {1, 2};                   let a = [1, 2]
+//                   List<Integer> a = List.of(1, 2);
+// 要素数            a.length ／ a.size()                a.count
+// 連想配列          Map<String, Integer> m              let m: [String: Int]
+// 添字の繰り返し     for (int i = 0; i < n; i++)         for i in 0..<n
+// 拡張for           for (int x : a)                     for x in a
+// 条件付きの繰り返し  for の中に if                        for x in a where 条件
+// 多分岐            switch (x) { case 1: ... break; }   switch x { case 1: ... }
+//                   break を書かないと次に落ちる           break は不要。網羅していないとエラー
+// 暗黙の型変換       int から double は自動               自動変換なし。Double(n) と書く
 
 // MARK: - チェック関数
 func check(_ name: String, _ condition: Bool) {
