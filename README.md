@@ -39,7 +39,7 @@
 | week09 | 総合演習（買い物メモアプリを読む・直す・広げる） | 09 | [week09/NOTE.md](week09/NOTE.md) ／ [week09/main.swift](week09/main.swift) | 未着手 |
 | week10 | 総復習、模擬試験、持ち帰り版 | 全章 | [week10/NOTE.md](week10/NOTE.md) | 未着手 |
 
-> 💡 その週の課題を終えたら「状態」を「✅ 完了」に更新してください。
+> 💡 その週の課題を終えたら「状態」を「✅ 完了」に更新してください。  
 > 💡 リファレンスの列の番号は、教材コードリポジトリ `swift-grammar-code` の `reference/` にある章の番号です。
 
 ---
