@@ -45,6 +45,7 @@ print(type(of: passingScore), type(of: targetAverage)) // type(of:)変数の型�
 // print(passingScore + targetAverage) // この行のコメントを外すと何が起きますか?
 print("目標平均との差: \(targetAverage - Double(passingScore))") // 明示的変換
 
+
 // 2.配列
 // 2-1
 let names = ["電子太郎", "電子花子", "山田一郎", "佐藤みなみ", "グエン・アン"]
