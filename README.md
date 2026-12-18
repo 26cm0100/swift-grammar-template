@@ -1,4 +1,4 @@
-# 自分専用 Swift 学習ノート
+# Swift 学習ノート
 
 > **氏名：** 安住　光司  
 > **学籍番号：** 26cm0101  
@@ -6,33 +6,29 @@
 
 ---
 
-## この学習ノートについて
+## 学習ノートについて
 
-このリポジトリは、Swift（1年生・後期）の授業で使う、あなた専用の学習ノートです。.
-
-文法の説明（リファレンス）は先生が書きます。ここに書くのは、あなた自身の言葉と実験です。
-
+このリポジトリは、Swift（1年生・後期）の授業で使う、あなた専用の学習ノートです。  
+文法の説明（リファレンス）は先生が書きます。ここに書くのは、あなた自身の言葉と実験です。  
 - 教材コードを読んで分かったこと
 - 生成AIに書かせたコードを、自分がどう変えて、どう説明できるか（4点セット）
 - コードを壊して試したら何が起きたか
 - 生成AIに何を聞いて、何が分かったか（AI質問ログ）
 
-同じ教材コードから始めても、つまずく場所も、気づくことも、一人ひとり違います。だからこの学習ノートは、世界に一つだけのものになります。
-
-毎回の授業の最低ラインは「コミット1回」です。書きかけでかまいません。GitHub に保存された状態で授業を終えてください。
+同じ教材コードから始めても、つまずく場所も、気づくことも、一人ひとり違います。だからこの学習ノートは、世界に一つだけのものになります。  
+毎回の授業の最低ラインは「コミット1回」です。書きかけでかまいません。GitHub に保存された状態で授業を終えてください。  
 
 ---
 
 ## 目次
-
 | 週 | 単元 | リファレンス | ファイル | 状態 |
 |---|------|------|------|------|
-| 日専祭 | 展示アプリ | — | [festival/README.md](festival/README.md) ／ [festival/READING.md](festival/READING.md) | 未着手 |
+| 日専祭 | 展示アプリ | — | [festival/README.md](festival/README.md) ／ [festival/READING.md](festival/READING.md) | 完了 |
 | week01 | 型と制御構文の再確認、配列・辞書・範囲 | 01 | [week01/NOTE.md](week01/NOTE.md) ／ [week01/main.swift](week01/main.swift) | 未着手 |
-| week02 | Optional | 02 | [week02/NOTE.md](week02/NOTE.md) ／ [week02/main.swift](week02/main.swift) | 未着手 |
-| week03 | 関数とタプル | 03 | [week03/NOTE.md](week03/NOTE.md) ／ [week03/main.swift](week03/main.swift) | 未着手 |
-| week04 | 構造体とクラス、値型と参照型 | 04 | [week04/NOTE.md](week04/NOTE.md) ／ [week04/main.swift](week04/main.swift) | 未着手 |
-| week05 | 列挙型と switch | 05 | [week05/NOTE.md](week05/NOTE.md) ／ [week05/main.swift](week05/main.swift) | 未着手 |
+| week02 | Optional | 02 | [week02/NOTE.md](week02/NOTE.md) ／ [week02/main.swift](week02/main.swift) | 完了 |
+| week03 | 関数とタプル | 03 | [week03/NOTE.md](week03/NOTE.md) ／ [week03/main.swift](week03/main.swift) | 完了 |
+| week04 | 構造体とクラス、値型と参照型 | 04 | [week04/NOTE.md](week04/NOTE.md) ／ [week04/main.swift](week04/main.swift) | 完了 |
+| week05 | 列挙型と switch | 05 | [week05/NOTE.md](week05/NOTE.md) ／ [week05/main.swift](week05/main.swift) | 完了 |
 | week06 | クロージャと高階関数 | 06 | [week06/NOTE.md](week06/NOTE.md) ／ [week06/main.swift](week06/main.swift) | 未着手 |
 | week07 | プロトコルと extension | 07 | [week07/NOTE.md](week07/NOTE.md) ／ [week07/main.swift](week07/main.swift) | 未着手 |
 | week08 | エラー処理とジェネリクス入門 | 08 | [week08/NOTE.md](week08/NOTE.md) ／ [week08/main.swift](week08/main.swift) | 未着手 |
